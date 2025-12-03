@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ชื่อหน้าเว็บ</title>
+</head>
+
+<body>
+</body>
+
+</html>
+
+<body>
+  <header>
+    <h1>Portfolio</h1>
+  </header>
+  <!-- TODO: สร้าง main ที่มี -->
+  <!-- 1. About section -->
+  <!-- - หัวข้อ -->
+  <header>
+    <h1>About Me</h1>
+    <figcaption>Prom Kathintong (พรหม กฐินทอง) </figcaption><br>
+    <figcaption>ปัจจุบันศึกษาอยู่ที่มหาวิทยาลัยบูรพา ชั้นปีที่ 2</figcaption><br>
+    <figcaption>คณะวิทยการสารสนเทศ</figcaption><br>
+    <figcaption>สาขา:เทคโนโลยีสารสนเทศเพื่ออุตสาหกรรมดิจิทัล</figcaption><br>
+
+  </header>
+  <!-- - รูปภาพตัวเอง <img> -->
+  <picture>
+    <source media="(min-width:650px)" srcset="Picture/_DSC5586.jpg">
+    <source media="(min-width:465px)" srcset="Picture/_DSC5586.jpg">
+    <img src="Picture/_DSC5586.jpg" style="width:15%;">
+  </picture>
+  <!-- - ข้อมูลประกอบ -->
+  <!-- 2. Portfolio section -->
+  <!-- - List of projects ใช้ <figure> และ <figcaption> -->
+  <figure>
+    <header>
+      <h1>List of Projects</h1>
+    </header>
+    <figcaption>1.ระบบจัดการสินค้าคงคลังแบบพยากรณ์ ใช้ Machine Learning
+      เพื่อพยากรณ์ความต้องการสินค้าและจัดการสต็อกอัตโนมัติ</figcaption><br>
+    <figcaption>2.แอปพลิเคชันค้นหาเพื่อนร่วมเดินทางด้วย AI
+      เชื่อมโยงผู้ใช้งานที่วางแผนเดินทางไปยังจุดหมายเดียวกันในช่วงเวลาใกล้เคียงกัน</figcaption><br>
+    <figcaption>3.เว็บไซต์รีวิวอาหารตามสภาพอากาศ
+      แสดงร้านอาหารแนะนำและเมนูยอดนิยมที่เหมาะสมกับอุณหภูมิและสภาพอากาศปัจจุบัน</figcaption><br>
+  </figure>
+  <!-- 3. Contact section -->
+  <!-- - Contact form -->
+  <div style="width: 30%">
+    <fieldset>
+      <legend>Drop the Contact</legend>
+      <label for="fname">ชื่อจริง:</label>
+      <input type="text" id="fname" name="firstname" required />
+      <label for="fname">นามสกุล:</label>
+      <input type="text" id="lname" name="lastname" required />
+      <br><label for="email">อีเมล:</label>
+      <input type="email" id="email" name="email" required />
+      <label for="bdate">วดปเกิด:</label>
+      <input type="date" id="bdate" name="BirthDate" required />
+      <fieldset>
+        <label>เพศ:</label><br>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">ชาย</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">หญิง</label>
+        <input type="radio" id="other" name="gender" value="other">
+        <label for="other">อื่นๆ</label><br>
+      </fieldset>
+      <label for="country">ประเทศ:</label>
+      <select id="country" name="country">
+        <option value="">--เลือกประเทศ--</option>
+        <option value="th">ไทย</option>
+        <option value="us">สหรัฐอเมริกา</option>
+      </select>
+      <br><label for="more">ข้อมูลเพิ่มเติม:</label>
+      <br><textarea id="message" name="message" rows="5" cols="40"></textarea>
+      <br><input type="checkbox" id="accpet" name="accpet" required />
+      <label for="accept">ฉันยอมรับเงื่อนไขการใช้บริการ:</label>
+    </fieldset>
+  </div>
+  <button type="submit">ส่งข้อมูล</button>
+  <button type="reset">ยกเลิก</button>
+  </form>
+  <!-- TODO: สร้าง footer -->
+  <header>
+    <h1>Hired Me to unlock full Potential And Thanks For reading</h1>
+  </header>
+</body>
+
+</html>
